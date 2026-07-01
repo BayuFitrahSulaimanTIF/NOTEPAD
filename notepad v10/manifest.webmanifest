@@ -1,0 +1,123 @@
+{
+  "name": "NOTAPAD - Catatan Mobile Offline",
+  "short_name": "NOTAPAD",
+  "description": "Aplikasi catatan mobile offline sederhana dengan kalender, pin catatan, profil, dan pengingat.",
+  "id": "https://notepadu.netlify.app/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#6750a4",
+  "lang": "id-ID",
+  "dir": "ltr",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tampilan utama NOTAPAD di perangkat mobile"
+    },
+    {
+      "src": "/assets/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Tampilan NOTAPAD di layar lebar"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tambah Catatan",
+      "short_name": "Tambah",
+      "description": "Buka NOTAPAD untuk menambah catatan baru.",
+      "url": "/?shortcut=tambah-catatan",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Daftar Catatan",
+      "short_name": "Catatan",
+      "description": "Buka daftar catatan NOTAPAD.",
+      "url": "/?shortcut=daftar-catatan",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Kalender",
+      "short_name": "Kalender",
+      "description": "Buka kalender NOTAPAD.",
+      "url": "/?shortcut=kalender",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Pisces AI",
+      "short_name": "Pisces",
+      "description": "Buka asisten AI offline Pisces di NOTAPAD.",
+      "url": "/?shortcut=pisces",
+      "icons": [
+        {
+          "src": "/assets/pisces-icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "scope_extensions": [
+    {
+      "origin": "https://notepadu.netlify.app"
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 390
+  },
+  "serviceworker": {
+    "src": "/sw.js",
+    "scope": "/",
+    "type": "classic"
+  }
+}
